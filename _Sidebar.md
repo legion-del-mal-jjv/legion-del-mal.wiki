@@ -1,5 +1,5 @@
 ## Home
-- [text] (Home)
+- [text](Home)
 
 ## About
 
